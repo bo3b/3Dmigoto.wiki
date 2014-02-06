@@ -1,0 +1,12 @@
+For anybody working on 3Dmigoto, you would probably like to be able to do source-level debugging of the code.  At a minimum, source-level debugging gives you the ability to understand how the code works and should allow for easier fixing of crashing bugs.
+
+To do source-level debugging do this:
+
+1. Make sure your target game is installed and all ready.
+1. Do a clean Debug build of 3Dmigoto.
+1. Drop _all_ of the debug files into your target game's executable folder. 
+1. Launch the target game.
+1. Make sure that 3Dmigoto is running and working properly, by trying to find shaders for example.
+1. Alt-tab out to get back to VS.
+1. Debug menu->Attach to Process in VS.  Choose the game executable.
+1. Set breakpoints in 3Dmigoto.
