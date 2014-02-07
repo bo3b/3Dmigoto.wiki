@@ -1,5 +1,5 @@
 ####This is a work in progress, and there might be better ways to use the tool.  It will also change as we figure out more and tune the tool for easier use.
-There are a lot of options, this is a guide using the most obvious settings as found in the default download. This outputs the asm version of the shaders, instead of hlsl version as an in-between step for something at least a little familiar.
+There are a lot of options, this is a guide using the most obvious settings as found in the default download. This currently outputs the hlsl version of the shaders, instead of asm version, because asm version cannot be reassembled. This also outputs all of the shaders so they can be searched in ShaderCache.
 
 1. Run the game once, clean, with no patching, no overrides.
 1. Make sure the target game is already setup at preferred resolution. Changing resolutions can cause problems.
