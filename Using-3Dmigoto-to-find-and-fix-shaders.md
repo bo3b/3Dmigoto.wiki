@@ -17,6 +17,8 @@ There are a lot of options, this is a guide using the most obvious settings as f
 * You should see a shader disappear, as they are skipped.
 * If you see a target shader, press A to mark a Pixel Shader, and B to mark a Vertex Shader.
 * Exit game.<br><br>
+
+##### Fix the marked shader
 * In the game executable directory find the d3d11_log.txt. Search in the log to find 'marked', and copy the shader hash number.
 * Find the shader in question in the ShaderCache folder. Pasting hash into the Find box is easiest.
 * Copy the version that ends with _replace.txt to the ShaderFixes folder. That version will now supersede the cache version.
