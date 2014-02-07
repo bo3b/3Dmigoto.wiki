@@ -10,3 +10,5 @@ To do source-level debugging do this:
 1. Alt-tab out to get back to VS.
 1. Debug menu->Attach to Process in VS.  Choose the game executable.
 1. Set breakpoints in 3Dmigoto.
+
+Note that Just in Time debugging does not work in Express versions of Visual Studio, so if you get an unhandled crash, it can't be started after the crash.  
