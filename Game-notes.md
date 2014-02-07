@@ -1,0 +1,10 @@
+### Bioshock Infinite
+
+Mostly working, certainly playable. <br>
+Some reports of broken shadows in different configurations. <br>
+Some reports of crashing with SwapChain error, possibly aspect ratio related. <br>
+Autofixes of 2500 shaders, manual fixes of 22 shaders. <br>
+
+### Saint's Row the Third
+
+Not working, crashes at launch while trying to decompile shaders.
