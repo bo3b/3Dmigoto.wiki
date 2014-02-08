@@ -11,7 +11,7 @@ There are a lot of options, this is a guide using the most obvious settings as f
 
 ##### Check to be sure that it is working, by using the shader hunting mechanism.
 * Launches will be slow because we are not using the caching. We aren't using caching because it can override .txt fixes and add confusion.
-* Default is with one XBox controller. You can change to a keyboard in the d3dx.ini file. 
+* Default input is with one XBox controller. You can change to a keyboard in the d3dx.ini file. 
 * Right shoulder steps up through active Pixel Shaders.
 * Right trigger steps up through active Vertex Shaders.
 * You should see a shader disappear, as they are skipped.
