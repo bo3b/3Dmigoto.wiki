@@ -1,4 +1,4 @@
-####This is a work in progress, and there are probably better ways to use the tool.  It will also change as we figure out more and tune the tool for easier use.
+####This is a work in progress, and there are probably better ways to use the tool.  It will also change as we figure out more and tune the tool for easier use. This is just to get started.
 There are a lot of options, this is a guide using the most obvious settings as found in the default download. This currently outputs the hlsl version of the shaders, instead of asm version, because asm version cannot be reassembled. This also outputs all of the shaders so they can be searched in ShaderCache.
 
 1. Run the game once, clean, with no patching, no overrides.
