@@ -1,4 +1,4 @@
-####This is a work in progress, and there are probably better ways to use the tool.  It will also change as we figure out more and tune the tool for easier use. This is just to get started.
+#####This is a work in progress, and there are probably better ways to use the tool.  It will also change as we figure out more and tune the tool for easier use. This is just to get started. This was tested using Bioshock Infinite.
 There are a lot of options, this is a guide using the most obvious settings as found in the default download. This currently outputs the hlsl version of the shaders, instead of asm version, because asm version cannot be reassembled. This also outputs all of the shaders so they can be searched in ShaderCache.
 
 1. Run the game once, clean, with no patching, no overrides.
@@ -6,7 +6,7 @@ There are a lot of options, this is a guide using the most obvious settings as f
 <br><br>
 1. Use the latest version from the Releases page here, it is already tuned for hunting as opposed to playing.
 1. Run game with 3Dmigoto installed.
-
+1. With no caching it can take a couple of minutes to launch.
 ***
 
 ##### Check to be sure that it is working, by using the shader hunting mechanism.
