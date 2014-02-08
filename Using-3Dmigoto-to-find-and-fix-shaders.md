@@ -24,5 +24,5 @@ There are a lot of options, this is a guide using the most obvious settings as f
 * Find the shader in question in the ShaderCache folder. Pasting hash into the Find box is easiest.
 * Copy the version that ends with _replace.txt to the ShaderFixes folder. That version will now supersede the cache version.
 * Edit the file to fix the shader. This is where you apply your superpower.
-* Not a fix, but for a quick disable, you can set the output location to zero in a vertex shader. Like:`  o2 = 0;`
+* Not a fix, but for a quick disable, you can set the output location to zero in a vertex shader. Like:`  o2 = 0;` Remember, this is HLSL not asm.
 * Relaunch game.  Your shader should be automatically picked up from ShaderFixes.
