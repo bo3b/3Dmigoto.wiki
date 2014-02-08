@@ -7,6 +7,7 @@ There are a lot of options, this is a guide using the most obvious settings as f
 1. Use the latest version from the Releases page here, it is already tuned for hunting as opposed to playing.
 1. Run game with 3Dmigoto installed.
 1. With no caching it can take a couple of minutes to launch.
+
 ***
 
 ##### Check to be sure that it is working, by using the shader hunting mechanism.
