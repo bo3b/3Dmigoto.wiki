@@ -4,4 +4,4 @@ Random notes as things pop up.
 
 * At launch, it can take a very long time to show anything, like 2 minutes. It is disassembling all the shaders during this time.  It is probably using the caching mechanism with cache_shaders=1. First time it builds .bin files for all shaders.  Next launch will be jittery, but fast.
 
-* If there is a .bin file, that will be loaded before any .txt replacement.  So any changes will be ignored.
+* If there is a .bin file, that will be loaded before any .txt replacement.  So any changes will be ignored, unless you delete the .bin and force it to be rebuilt.
