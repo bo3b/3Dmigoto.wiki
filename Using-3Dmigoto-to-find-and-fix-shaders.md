@@ -5,6 +5,7 @@ There are a lot of options, this is a guide using the most obvious d3dx.ini sett
 1. Make sure the target game is already setup at preferred resolution. Changing resolutions can cause problems.
 <br><br>
 1. Use the latest version from the Releases page here, it is already tuned for shader hunting as opposed to playing.
+1. Unzip the files into the game executable directory. (Yes, there are a lot of files, we'll work on that.)
 1. Run game with 3Dmigoto installed.
 1. With no caching it can take a couple of minutes to launch.
 
