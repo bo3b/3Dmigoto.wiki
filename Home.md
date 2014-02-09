@@ -4,6 +4,7 @@ Welcome to the 3Dmigoto wiki!
 
 [Source-level debugging of 3Dmigoto](https://github.com/bo3b/3Dmigoto/wiki/Source-level-debugging-using-VS2013-Express)
 
+[Notes specific to each game](https://github.com/bo3b/3Dmigoto/wiki/Game-notes)
 <br>
 <br>
 <br>
