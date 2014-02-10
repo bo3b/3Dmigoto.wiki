@@ -8,3 +8,7 @@ Autofixes of 2500 shaders, manual fixes of 22 shaders. <br>
 ### Saint's Row the Third
 
 Not working, crashes at launch while trying to decompile shaders.
+
+### Anno 2070
+
+Not working, crashes at launch while calling a missing routine in DX11.
