@@ -12,3 +12,7 @@ Not working, crashes at launch while trying to decompile shaders.
 ### Anno 2070
 
 Not working, crashes at launch while calling a missing routine in DX11.
+
+### Assassins Creed 3
+
+Not working, crashes at launch while trying to decompile shaders.
