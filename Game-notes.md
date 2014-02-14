@@ -1,3 +1,12 @@
+### Assassins Creed 3
+
+Working. Playable. A number of bad shaders will show up in log as caught exceptions.<br>
+When marking shaders during hunting, the shader will flicker instead of be skipped.
+
+### Deus Ex:Human Revolution
+
+Working and playable. Disable built in 3D render, and set `automatic_mode=1` in d3dx.ini to force 3D Vision on. Marking and hunting shaders is working.
+
 ### Bioshock Infinite
 
 Mostly working, certainly playable. <br>
@@ -11,9 +20,5 @@ Not working, crashes at launch while trying to decompile shaders.
 
 ### Anno 2070
 
-Not working, crashes at launch while calling a missing routine in DX11.
-
-### Assassins Creed 3
-
-Working. Playable. A number of bad shaders will show up in log as caught exceptions.<br>
-When marking shaders during hunting, the shader will flicker instead of be skipped.
+Not working, crashes at launch while calling a missing routine in DX11.<br>
+Haven't tried with v0.52
