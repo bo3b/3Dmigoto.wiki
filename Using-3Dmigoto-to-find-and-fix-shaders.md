@@ -23,7 +23,7 @@ There are a lot of options, this is a guide using the most obvious d3dx.ini sett
 * In the game executable directory find the d3d11_log.txt. Search in the log to find 'marked', and copy the shader hash number.
 * Find the shader in question in the ShaderCache folder. Pasting hash into the Find box is easiest.
 * Copy the version that ends with _replace.txt to the ShaderFixes folder. That version will now supersede the cache version.
-* Edit the file to fix the shader. This is where you apply your superpower.
+* Edit the file to fix the shader. This is where you apply your superpower.<sup>1</sup>
 * Not a fix, but for a quick disable, you can set the output location to zero in a vertex shader. Like:`  o2 = 0;` Remember, this is HLSL not asm.
 * Relaunch game.  Your patched shader should be automatically picked up from ShaderFixes.
 <br><br>
@@ -34,3 +34,10 @@ There are a lot of options, this is a guide using the most obvious d3dx.ini sett
 * If you make syntax errors, you will get a `---------BEGIN-------` block around the error.
 * The game might grab the xbox controller too, in which case shader hunting might induce shooting. Change to a second controller by setting `XInputDevice=1`
 * If you want to see every shader for the game instead of just the ones loaded while playing, set `export_shaders=1`
+<br>
+<br>
+
+<sup>1</sup> Superpowers available to all after study of [how 3D works.](http://helixmod.blogspot.com/2014/01/learning-how-to-fix-games.html)
+
+<br>
+<br>
