@@ -15,4 +15,5 @@ Not working, crashes at launch while calling a missing routine in DX11.
 
 ### Assassins Creed 3
 
-Not working, crashes at launch while trying to decompile shaders.
+Working. Playable. A number of bad shaders will show up in log as caught exceptions.<br>
+When marking shaders during hunting, the shader will flicker instead of be skipped.
