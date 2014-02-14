@@ -9,6 +9,12 @@ Working and playable. <br>
 Disable built in 3D render, and set `automatic_mode=1` in d3dx.ini to force 3D Vision on. <br>
 Marking and hunting shaders is working.
 
+### Sleeping Dogs
+
+Working, and playable. <br>
+Disable built in 3D render, and set `automatic_mode=1` in d3dx.ini to force 3D Vision on. <br>
+Unlocks convergence and separation.  Will need fixes.
+
 ### Bioshock Infinite
 
 Mostly working, certainly playable. <br>
