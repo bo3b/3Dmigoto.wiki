@@ -5,7 +5,9 @@ When marking shaders during hunting, the shader will flicker instead of be skipp
 
 ### Deus Ex:Human Revolution
 
-Working and playable. Disable built in 3D render, and set `automatic_mode=1` in d3dx.ini to force 3D Vision on. Marking and hunting shaders is working.
+Working and playable. <br>
+Disable built in 3D render, and set `automatic_mode=1` in d3dx.ini to force 3D Vision on. <br>
+Marking and hunting shaders is working.
 
 ### Bioshock Infinite
 
