@@ -18,7 +18,7 @@ For using the keyboard to find shaders, here is a complete d3dx.ini that I used 
 	calls=1
 
 	; Log Input key actions
-	input=0
+	input=1
 
 	; Log NVAPI convergence modifications
 	convergence=0
@@ -26,7 +26,7 @@ For using the keyboard to find shaders, here is a complete d3dx.ini that I used 
 	separation=0
 
 	; Super verbose massive log
-	debug=0
+	debug=1
 
 
 	;------------------------------------------------------------------------------------------------------
@@ -188,7 +188,7 @@ For using the keyboard to find shaders, here is a complete d3dx.ini that I used 
 	export_fixed=0
 
 	; store a copy of all shaders sent to DX11 as ASM text files.
-	export_shaders=0
+	export_shaders=1
 
 	; store shaders as HLSL code.
 	export_hlsl=1
@@ -348,5 +348,3 @@ For using the keyboard to find shaders, here is a complete d3dx.ini that I used 
 	;Map1=from 3e99999a to 0.3
 	;Map2=from 3f800000 to 1.0
 	;Map3=from 3f666666 to 0.9
-
-
