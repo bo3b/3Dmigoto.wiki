@@ -1,7 +1,7 @@
 ##### These are notes for experimenting with 3Dmigoto on AC3.  
 
 The latest version of the tool v0.52 is running, but is catching shader exceptions instead of fixing them. That means that some shaders are going to be marked 'bad', and not available for dumping.  So it's running, but is probably not enough to complete all the fixes yet. The shaders that flicker can be marked, but are in the subset that are causing exceptions, so the HLSL is not generated.  It is possible to examine the ASM though.
-<br>
+<br><br>
 It should be possible to find and fix some broken shaders though. 
 
 <br>
