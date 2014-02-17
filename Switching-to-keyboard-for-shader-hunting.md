@@ -1,5 +1,7 @@
 ######If you don't have XBox controllers, you will probably want to use the keyboard to find and mark shaders. There are default keys assigned below, but you can change them to anything you prefer, including volume buttons, macro keys and anything XInput supports. You want these keys to not conflict with anything the game itself uses.  I've made this example Helix style, since a lot of us are familiar with that layout.
 
+***
+
 Go to the d3dx.ini file and find the section that starts with:
 
 	;------------------------------------------------------------------------------------------------------
@@ -81,3 +83,16 @@ Change the whole section to the following code to disable XBox controller and en
 	;tune_up=Insert
 	;tune_down=Delete
 	
+######If you are using a localized system, you will want to change the names in the text to match your language. In Spanish for example, you need 
+	; Use a DirectX input device for input.
+	Input=Teclado
+
+	; Example keyboard shortcut configuration using keypad
+	next_pixelshader=NUMERO 2
+	previous_pixelshader=NUMERO 1
+	mark_pixelshader=NUMERO 3
+	next_vertexshader=NUMERO 5
+	previous_vertexshader=NUMERO 4
+	mark_vertexshader=NUMERO 6
+
+
