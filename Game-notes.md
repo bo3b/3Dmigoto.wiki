@@ -24,9 +24,14 @@ Autofixes of 2500 shaders, manual fixes of 22 shaders. <br>
 
 ### Saint's Row the Third
 
-Not working, crashes at launch while trying to decompile shaders.
+Mostly working. Runs without crashing. Decompiles shaders without exceptions. <br>
+Looks even worse than usual.<br>
 
 ### Anno 2070
 
 Not working, crashes at launch while calling a missing routine in DX11.<br>
 Haven't tried with v0.52
+
+### Assassins Creed 4
+
+Crashes at launch with v0.52 in dxgi. <br>
