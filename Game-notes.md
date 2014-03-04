@@ -35,3 +35,7 @@ Haven't tried with v0.52
 ### Assassins Creed 4
 
 Crashes at launch with v0.52 in dxgi. <br>
+
+### Thief 4
+
+DHR reports that it runs without crashing, but is unable to hunt shaders.<br>
