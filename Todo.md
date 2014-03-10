@@ -1,6 +1,7 @@
 Big wins:
 * Crashes in decompiler.
 * Save decompiled marked shader into ShaderFixes upon mark.
+* Some way to automate texture hunting for separating UI elements.
 
 Small but worthy:
 * kill fflush calls with unbuffered i/o
