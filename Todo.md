@@ -10,3 +10,6 @@ Small but worthy:
 * Secure Template Overloads to fix warnings.
 * Restructure include files.
 * Build proper QueryInterface callback to get original D3D11Wrapper object for reloader.
+* Restructure if/then/else sequences to early returns for readability.
+* Subroutines tend to be too large. Factor out common techniques into subroutines.
+* Maybe set a default name space with using, which will emphasize variations from the norm.
