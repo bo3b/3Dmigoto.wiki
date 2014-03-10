@@ -8,6 +8,7 @@ When marking shaders during hunting, the shader will flicker instead of be skipp
 Working and playable. <br>
 Disable built in 3D render, and set `automatic_mode=1` in d3dx.ini to force 3D Vision on. <br>
 Marking and hunting shaders is working.
+Check with mike_ar69 who started a dx9 fix.
 
 ### Sleeping Dogs
 
