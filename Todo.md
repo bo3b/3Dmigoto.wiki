@@ -13,3 +13,5 @@ Small but worthy:
 * Restructure if/then/else sequences to early returns for readability.
 * Subroutines tend to be too large. Factor out common techniques into subroutines.
 * Maybe set a default name space with using, which will emphasize variations from the norm.
+* Remove XInput9_1_0 as unneeded now.
+* Remove older compilers? 
