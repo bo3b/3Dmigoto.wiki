@@ -40,3 +40,7 @@ Crashes at launch with v0.52 in dxgi. <br>
 ### Thief 4
 
 DHR reports that it runs without crashing, but is unable to hunt shaders.<br>
+
+### Arma 3
+
+Richie72 reports that it doesn't run at all. Doesn't seem to load. <br>
