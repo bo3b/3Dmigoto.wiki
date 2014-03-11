@@ -2,6 +2,7 @@ Big wins:
 * Crashes in decompiler.
 * Save decompiled marked shader into ShaderFixes upon mark.
 * Some way to automate texture hunting for separating UI elements.
+* Keep the original ASM comments for the HLSL files.
 
 Small but worthy:
 * kill fflush calls with unbuffered i/o
