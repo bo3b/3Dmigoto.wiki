@@ -13,6 +13,8 @@ Welcome to the 3Dmigoto wiki!
 [Source-level debugging of 3Dmigoto](https://github.com/bo3b/3Dmigoto/wiki/Source-level-debugging-using-VS2013-Express)
 
 [Misc Notes](https://github.com/bo3b/3Dmigoto/wiki/Notes)
+
+[Todo list](https://github.com/bo3b/3Dmigoto/wiki/Todo)
 <br>
 <br>
 <br>
