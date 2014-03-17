@@ -1,7 +1,8 @@
 ### Assassins Creed 3
 
-Working. Playable. A number of bad shaders will show up in log as caught exceptions.<br>
-When marking shaders during hunting, the shader will flicker instead of be skipped.
+Working. Playable. Shader exceptions are all fixed, so _all_ shaders are available.<br>
+When marking shaders during hunting, the shader will flicker instead of be skipped. <br>
+Possibly fixable with 0.54 or above.
 
 ### Deus Ex:Human Revolution
 
@@ -44,3 +45,7 @@ DHR reports that it runs without crashing, but is unable to hunt shaders.<br>
 ### Arma 3
 
 Richie72 reports that it doesn't run at all. Doesn't seem to load. <br>
+
+### AvP
+
+Crashes at launch with 0.54. <br>
