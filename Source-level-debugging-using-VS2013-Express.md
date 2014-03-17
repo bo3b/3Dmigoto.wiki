@@ -12,3 +12,5 @@ To do source-level debugging do this:
 1. Set breakpoints in 3Dmigoto.
 
 Note that Just in Time debugging does not work in Express versions of Visual Studio, so if you get an unhandled crash, it can't be started after the crash.  
+
+New feature: Added a wait loop upon initialization that will optionally wait for you to Attach from Visual Studio.  Add the hidden tag of `waitfordebugger=1` into the Logging section of d3dx.ini.  It's hidden because it will cause game hangs for the unwary, and only useful to those using Visual Studio.
