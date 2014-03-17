@@ -1,5 +1,5 @@
 Big wins:
-* Crashes in decompiler.
+* Need access to Inverse matrix. Might already be there.
 * Save decompiled marked shader into ShaderFixes upon mark.
 * Some way to automate texture hunting for separating UI elements.
 * Keep the original ASM comments for the HLSL files.
