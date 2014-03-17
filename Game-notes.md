@@ -36,7 +36,7 @@ Still crashes with 0.54.
 
 ### Assassins Creed 4
 
-Crashes at launch with v0.52 in dxgi. <br>
+Now working with bug fix past 0.54. Runs without crashing. <br>
 
 ### Thief 4
 
