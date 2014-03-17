@@ -48,4 +48,4 @@ Richie72 reports that it doesn't run at all. Doesn't seem to load. <br>
 
 ### AvP
 
-Crashes at launch with 0.54. <br>
+Flugan reports it crashes at launch with 0.54. <br>
