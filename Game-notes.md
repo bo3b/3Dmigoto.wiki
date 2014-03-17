@@ -32,7 +32,7 @@ Looks even worse than usual.<br>
 ### Anno 2070
 
 Not working, crashes at launch while calling a missing routine in DX11.<br>
-Haven't tried with v0.52
+Still crashes with 0.54.
 
 ### Assassins Creed 4
 
