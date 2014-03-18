@@ -2,7 +2,8 @@
 
 Working. Playable. Shader exceptions are all fixed, so _all_ shaders are available.<br>
 When marking shaders during hunting, the shader will flicker instead of be skipped. <br>
-Possibly fixable with 0.54 or above.
+Possibly fixable with 0.54 or above. <br>
+Some warnings in HLSL code, and an Assert crash at level loading.
 
 ### Deus Ex:Human Revolution
 
@@ -40,11 +41,12 @@ Now working with bug fix past 0.54. Runs without crashing. <br>
 
 ### Thief 4
 
-DHR reports that it runs without crashing, but is unable to hunt shaders.<br>
+Volnaiska tested 0.53 and logs indicate it does not appear to load the d3d11.dll.<br>
 
 ### Arma 3
 
-Richie72 reports that it doesn't run at all. Doesn't seem to load. <br>
+Tested with 0.53, loads and runs. <br>
+Generates errors in HLSL shaders, so not usable at present.<br>
 
 ### AvP
 
