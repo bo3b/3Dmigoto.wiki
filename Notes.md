@@ -7,3 +7,5 @@ Random notes as things pop up. These will likely get moved to better spots.
 * If there is a .bin file, that will be loaded before any .txt replacement.  So any changes will be ignored, unless you delete the .bin and force it to be rebuilt.
 
 * If you want to disable a specific shader or skip it, you can add a file to ShaderFixes like `7ca36f0ff0ee6ea9-ps_bad.txt`.
+
+* Can make a 64 bit version of the tool, but it doesn't run properly.  Needs more debugging.
