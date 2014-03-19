@@ -5,6 +5,7 @@ Big wins:
 * Keep the original ASM comments for the HLSL files.
 
 Small but worthy:
+* decode.cpp has a FindVersion routine that we should use instead of dissassemble entire thing.
 * All hash>>32 to %016llx
 * logging package log4c?
 * Secure Template Overloads to fix warnings.
