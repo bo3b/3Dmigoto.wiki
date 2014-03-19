@@ -51,3 +51,8 @@ Generates errors in HLSL shaders, so not usable at present.<br>
 ### AvP
 
 Flugan reports it crashes at launch with 0.54. <br>
+
+### Splinter Cell Blacklist
+
+Mike reports that it gets Assert boxes, and thus won't run. <br>
+Is attaching, and debug log has numerous shaders dumped, but not presently usable. <br>
