@@ -3,7 +3,7 @@ There are a lot of options, this is a guide using the most obvious d3dx.ini sett
 
 1. Run the game once, clean, with no patching, no overrides.
 1. Make sure the target game is already setup at preferred resolution. Changing resolutions can cause problems.
-1. Use the latest version from the Releases page [here](https://github.com/bo3b/3Dmigoto/releases/download/v0.5-beta/3Dmigoto-0.5_beta.zip), it is already tuned for shader hunting as opposed to playing.
+1. Use the latest version from the Releases page [here](https://github.com/bo3b/3Dmigoto/releases), it is already tuned for shader hunting as opposed to playing.
 1. Unzip the files into the game executable directory. (Yes, there are a lot of files, we'll work on that.)
 1. Run game with 3Dmigoto installed.
 1. With no caching it can take a couple of minutes to launch.
@@ -12,11 +12,11 @@ There are a lot of options, this is a guide using the most obvious d3dx.ini sett
 
 ##### Check to be sure that it is working, by using the shader hunting mechanism.
 * Launches will be slow because we are not using the caching. We aren't using caching because .bin files override .txt fixes and can add confusion.
-* Default input is with one XBox controller. You can change to a keyboard or 2nd controller in the d3dx.ini file. 
-* Right shoulder steps up through active Pixel Shaders. Left shoulder steps down.
-* Right trigger steps up through active Vertex Shaders. Left trigger steps down.
+* Default input is with keyboard. You can change to an XBox controller in the d3dx.ini file. 
+* Numpad 2 steps up through active Pixel Shaders. Numpad 1 steps down.
+* Numpad 5 steps up through active Vertex Shaders. Numpad 4 steps down.
 * You should see a shader disappear, as they are skipped.
-* When you see a target shader, press A to mark a Pixel Shader, or B to mark a Vertex Shader.
+* When you see a target shader, press Numpad 3 to mark a Pixel Shader, or Numpad 6 to mark a Vertex Shader.
 * Exit game.<br><br>
 
 ##### Fix the marked shader
@@ -29,7 +29,7 @@ There are a lot of options, this is a guide using the most obvious d3dx.ini sett
 <br><br>
 
 ##### Some options
-* The automatic techniques are turned off, except for automatically adding stereo correction to all vertex shaders with `fix_sv_position=1`
+* The automatic techniques are turned off by default.  You might experiment with automatically adding stereo correction to all vertex shaders with `fix_sv_position=1`
 * If you want to enable caching to speed up launches, you can set `cache_shaders=1`. Be careful of the .bin, be sure to delete .bin whenever you make changes to .txt.
 * If you make syntax errors, you will get a `---------BEGIN-------` block around the error.
 * The game might grab the xbox controller too, in which case shader hunting might induce shooting. Change to a second controller by setting `XInputDevice=1`
