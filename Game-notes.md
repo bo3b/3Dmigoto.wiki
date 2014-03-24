@@ -30,6 +30,11 @@ Autofixes of 2500 shaders, manual fixes of 22 shaders. <br>
 Mostly working. Runs without crashing. Decompiles shaders without exceptions. <br>
 Looks even worse than usual.<br>
 
+### Saint's Row the Fourth
+
+Pirateguybrush reports that it is working within the game, without crashes. <br>
+Shader hunting is working.  Game is missing a lot of shaders and is not playable. <br>
+
 ### Anno 2070
 
 Not working, crashes at launch while calling a missing routine in DX11.<br>
