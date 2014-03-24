@@ -1,3 +1,5 @@
+Updated 3-23-14
+
 ### Arma 3
 
 Richie72 reports tested with 0.53, loads and runs. <br>
@@ -103,6 +105,14 @@ Hunting: No <br>
 Volnaiska tested 0.53 and logs indicate it does not appear to load the d3d11.dll.<br>
 Loads: No <br>
 No Crash: No <br>
+Hunting: No <br>
+
+### Titanfall
+
+Flugan reports that the experimental x64 wrapper actually runs here and dumps shaders. <br>
+But the hunting shaders is not working, so we can't yet track down crosshair.<br>
+Loads: Yes <br>
+No Crash: Yes <br>
 Hunting: No <br>
 
 <br>
