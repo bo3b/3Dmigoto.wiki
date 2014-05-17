@@ -96,3 +96,6 @@ Change the whole section to the following code to disable XBox controller and en
 	mark_vertexshader=NUMERO 6
 
 
+######For German it's:
+    Input=Tastatur
+    previous_pixelshader=1 (ZEHNERTASTATUR)
