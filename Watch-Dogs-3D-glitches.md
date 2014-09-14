@@ -8,15 +8,15 @@ This should be a better way to keep track of known 3D glitches in the game. Noth
 
 [Cash-run AR game minimap slightly off.](http://sg.bo3b.net/watchdogs/watch_dogs38_85.jps)
 
-[Darkness bug in Pawnee.](http://sg.bo3b.net/watchdogs/Watch_Dogs77_85.jps) [Map](http://sg.bo3b.net/watchdogs/Watch_Dogs78_85.jps)
+[Darkness bug in Pawnee.](http://sg.bo3b.net/watchdogs/watch_dogs77_85.jps) [Map](http://sg.bo3b.net/watchdogs/watch_dogs78_85.jps)
 
-[Lights over bottles.](http://sg.bo3b.net/watchdogs/Watch_Dogs73_85.jps) [Map](http://sg.bo3b.net/watchdogs/Watch_Dogs74_85.jps)
+[Lights over bottles.](http://sg.bo3b.net/watchdogs/watch_dogs73_85.jps) [Map](http://sg.bo3b.net/watchdogs/watch_dogs74_85.jps)
 
-[Water haloing, not time dependent.](http://sg.bo3b.net/watchdogs/Watch_Dogs68_85.jps) [Map](http://sg.bo3b.net/watchdogs/Watch_Dogs69_85.jps)
+[Water haloing, not time dependent.](http://sg.bo3b.net/watchdogs/watch_dogs68_85.jps) [Map](http://sg.bo3b.net/watchdogs/watch_dogs69_85.jps)
 
-[Left road edge lighting.](http://sg.bo3b.net/watchdogs/Watch_Dogs63_85.jps) [Map](http://sg.bo3b.net/watchdogs/Watch_Dogs64_85.jps)
+[Left road edge lighting.](http://sg.bo3b.net/watchdogs/watch_dogs63_85.jps) [Map](http://sg.bo3b.net/watchdogs/watch_dogs64_85.jps)
 
-[Target cursor wrong depth in garage.](http://sg.bo3b.net/watchdogs/Watch_Dogs60_85.jps) 
+[Target cursor wrong depth in garage.](http://sg.bo3b.net/watchdogs/watch_dogs60_85.jps) 
 
 ----
 
