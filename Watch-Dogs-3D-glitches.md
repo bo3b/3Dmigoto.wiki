@@ -20,7 +20,6 @@ http://photos.3dvisionlive.com/chtiblue/album/54170fd6d475fe5d670000f3/
 
 * [Left road edge lighting.](http://sg.bo3b.net/watchdogs/watch_dogs63_85.jps) [Map](http://sg.bo3b.net/watchdogs/watch_dogs64_85.jps)
 
-* [Target cursor wrong depth in garage.](http://sg.bo3b.net/watchdogs/watch_dogs60_85.jps) 
 
 ----
 
@@ -28,3 +27,5 @@ http://photos.3dvisionlive.com/chtiblue/album/54170fd6d475fe5d670000f3/
 [Odd clipping on text for 'hotspots'. At lower convergence, it's OK. rasterizer_disable_scissor=1 already set.](http://sg.bo3b.net/watchdogs/Watch_Dogs51_85.jps)
 
 ??[Chessboard navigation at wrong depth.](http://sg.bo3b.net/watchdogs/Watch_Dogs52_85.jps)
+
+[Target cursor wrong depth in garage.](http://sg.bo3b.net/watchdogs/watch_dogs60_85.jps) Was affected by moving profiler info panel deeper.
