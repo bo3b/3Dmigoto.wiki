@@ -2,6 +2,10 @@ This should be a better way to keep track of known 3D glitches in the game. Noth
 
 ----
 
+Pawnee glitches from chtiblue: 
+http://photos.3dvisionlive.com/chtiblue/album/54170fd6d475fe5d670000f3/
+
+----
 * [Darkness bug in Pawnee.](http://sg.bo3b.net/watchdogs/watch_dogs77_85.jps) [Map](http://sg.bo3b.net/watchdogs/watch_dogs78_85.jps)
 
 * [Halo near water, only at sunset.](http://sg.bo3b.net/watchdogs/Watch_Dogs49_85.jps)
