@@ -1,4 +1,8 @@
-Welcome to the 3Dmigoto wiki!
+Welcome to the 3Dmigoto wiki!  (fairly out of date)
+
+***
+
+[7-20-15: Using the texture filtering in v1.1.34](https://github.com/bo3b/3Dmigoto/wiki/Texture-Filtering)
 
 ***
 
