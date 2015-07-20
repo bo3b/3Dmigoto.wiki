@@ -49,6 +49,7 @@ analyse_options = filename_reg dump_tex
 ```
 
 Reload the config, enable hunting then press F8 and you should end up with a bunch of files like this with the hashes in the filename:
-`ps-t0-xxxxxx=713b30ee2f686ce5-vs=58eb4d71f0a77dc3-ps=7ff9e9526ba34616.dds
+
+` ps-t0-xxxxxx=713b30ee2f686ce5-vs=58eb4d71f0a77dc3-ps=7ff9e9526ba34616.dds`
 
 If you have any tools that can work with whatever format dds files they are in you can even open them to check which texture they are. I've been adding more formats to ddsinfo.py as I come across them to convert them to .png files.
