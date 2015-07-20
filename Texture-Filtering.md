@@ -53,3 +53,16 @@ Reload the config, enable hunting then press F8 and you should end up with a bun
 ` ps-t0-xxxxxx=713b30ee2f686ce5-vs=58eb4d71f0a77dc3-ps=7ff9e9526ba34616.dds`
 
 If you have any tools that can work with whatever format dds files they are in you can even open them to check which texture they are. I've been adding more formats to ddsinfo.py as I come across them to convert them to .png files.
+
+***
+
+DHR found that at present:
+> Also is important to mention that with 3Dmigoto is necessary to use the PS in the hash part, for the example:
+
+>```
+[ShaderOverrideHUD1]
+Hash=7ff9e9526ba34616  <---- Use the PS, not VS
+x2=ps-t0
+```
+
+> I just use this to push only the Crosshair and Target icon in Crysis 3, the rest of the HUD is untouch.
