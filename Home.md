@@ -6,7 +6,7 @@ Welcome to the 3Dmigoto wiki!  (fairly out of date)
 
 [Using the arbitrary resource copying in v1.2.4](https://github.com/bo3b/3Dmigoto/wiki/Resource-Copying)
 
-[Tutorial for adding an automatic crosshair depth adjustment](https://github.com/bo3b/3Dmigoto/wiki/Auto-Crosshair)
+[Tutorial for adding an automatic crosshair depth adjustment (Advanced!)](https://github.com/bo3b/3Dmigoto/wiki/Auto-Crosshair)
 ***
 
 [Getting started finding and fixing shaders ](https://github.com/bo3b/3Dmigoto/wiki/Using-3Dmigoto-to-find-and-fix-shaders)
