@@ -2,7 +2,7 @@ There's a few pieces you need to get an auto crosshair working, and you will nee
 
 # Step 1: Copy the depth buffer
 
-Firstly, you will need to get access to the depth buffer in the crosshair's vertex shader, which you can use the new resource copying feature introduced in 3DMigoto 1.2.4 for.
+Firstly, you will need to get access to the depth buffer in the crosshair's vertex shader, which you can use the new resource copying feature introduced in 3DMigoto 1.2.4.
 
 ### Option 1: Simple
 If the game leaves the depth buffer assigned while it is drawing UI elements, you can simply do this to copy it to texture 110 in the vertex shader:
