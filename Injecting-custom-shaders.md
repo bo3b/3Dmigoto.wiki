@@ -1,0 +1,57 @@
+This adds new CustomShader sections to the d3dx.ini which can be used to
+load custom shaders (of any type).
+
+These shaders can be called from any other section that implements a
+command list, such as a ShaderOverride (to run a custom shader before or
+after another shader), Present (e.g. to implement a custom overlay or
+debug visualisation), or other CustomShaders (could be useful to chain
+together a number of related shaders that all have a common vertex
+shader).
+
+When they are called they will save any currently bound shaders and bind
+their own (note - they currently don't unbind shaders that they don't
+replace - keep that in mind if trying to inject at a point where hull,
+domain or geometry shaders may be in use). They will restore the
+original shaders after they have run.
+
+The type of draw/dispatch call should be specified in the CustomShader
+section to actually draw the shader (in fact these can be called from
+any command list if one was so inclined). All draw calls except indirect
+are supported.
+
+The biggest missing feature is the ability to create custom resources
+(e.g. vertex buffers, render targets or UAVs to pass between shaders),
+but this still has some use even without this support. Vertex shaders
+can manufacture their own coordinates from the SV_VertexID, and we can
+render to existing render targets, or copies of existing render targets.
+
+We also will want to be able to control the output merger state for this
+to be most useful.
+
+e.g.
+
+```
+[CustomShaderDebugOverlay]
+vs = ShaderFixes/my_custom_vs.hlsl
+ps = ShaderFixes/my_custom_ps.hlsl
+ps-t100 = ResourceThatIAmDebugging
+Draw = 6, 0
+post ps-t100 = null
+```
+
+```
+[CustomShaderInjectedCS]
+cs = ShaderFixes/my_custom_cs.hlsl
+Dispatch = 8, 4, 1
+```
+
+```
+[ShaderOverrideFoo]
+Hash = ...
+run = CustomShaderInjectedCS
+```
+
+```
+[Present]
+run = CustomShaderDebugOverlay
+```
