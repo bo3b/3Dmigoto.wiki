@@ -57,8 +57,7 @@ run = CustomShaderDebugOverlay
 ```
 
 my_custom_vs.hlsl
-```
-void main(
+```void main(
   out float4 pos : SV_Position0,
   out float2 texcoord : TEXCOORD0,
   uint vertex : SV_VertexID)
@@ -94,3 +93,13 @@ void main(
 	texcoord = pos.xy / 2 + 0.5;
 }
 ```
+
+my_custom_ps.hlsl
+```void main(
+  float4 pixel_pos : SV_Position0,
+  float2 texcoord : TEXCOORD0,
+  out float4 result : SV_Target0)
+{
+	// do your stuff here
+	result = in2 + in1;
+}```
