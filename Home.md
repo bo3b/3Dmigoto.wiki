@@ -1,6 +1,8 @@
 Welcome to the 3Dmigoto wiki!  (fairly out of date)
 
 ***
+[Injecting custom shaders in v1.2.22](https://github.com/bo3b/3Dmigoto/wiki/Injecting-custom-shaders)
+
 [Output Merger blend state override in v1.2.30](https://github.com/bo3b/3Dmigoto/wiki/Output-Merger-blend-state-override)
 
 [7-20-15: Using the texture filtering in v1.1.34](https://github.com/bo3b/3Dmigoto/wiki/Texture-Filtering)
