@@ -57,7 +57,7 @@ run = CustomShaderDebugOverlay
 ```
 
 my_custom_vs.hlsl
-'''
+```
 void main(
   out float4 pos : SV_Position0,
   out float2 texcoord : TEXCOORD0,
@@ -93,4 +93,4 @@ void main(
 	// Note to all our 3D shaderhackers - this is where halos come from:
 	texcoord = pos.xy / 2 + 0.5;
 }
-'''
+```
