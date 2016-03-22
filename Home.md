@@ -1,6 +1,7 @@
 Welcome to the 3Dmigoto wiki!  (fairly out of date)
 
 ***
+[Output Merger blend state override in v1.2.35](https://github.com/bo3b/3Dmigoto/wiki/Output-Merger-blend-state-override)
 
 [7-20-15: Using the texture filtering in v1.1.34](https://github.com/bo3b/3Dmigoto/wiki/Texture-Filtering)
 
