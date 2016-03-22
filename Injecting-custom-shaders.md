@@ -105,5 +105,5 @@ void main(
   out float4 result : SV_Target0)
 {
 	// do your stuff here
-	result = in2 + in1;
+	result = float4(1,0,0,1);
 }```
