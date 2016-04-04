@@ -20,6 +20,6 @@ this texture from a ShaderOverride section (for performance reasons)
 ```
 [TextureOverride1]
 Hash = yyy
-ps-t0 = ResourceReplaceTexture1]
+ps-t0 = ResourceReplaceTexture1
 ```
 The hash of a texture (yyy) can be found in the ShaderUsage.txt or in the filename of a texture dumped by executing the frame analysis with the analyse_options set to one of the dump_tex_* values
