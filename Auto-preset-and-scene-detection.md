@@ -22,7 +22,7 @@ Hash = psxxxx
 Partner = vsxxxx
 Preset = Menu
 
-[ShaderOverridePresetMenu1]
+[ShaderOverridePresetCutscene1]
 Hash = psxxxx
 Partner = vsxxxx
 Preset = Cutscene
