@@ -14,17 +14,19 @@ separation = 1.0
 convergence = 0.3
 </pre>
 
-2. Find out the VS, PS or VS/PS pair that only appears in the scene in which you want to apply a preset. This part might be a little tricky because sometimes you think you found a particular VS/PS pair that only appears in a scene but only later discover that it is also used somewhere else. Use frame analyse and TextureOverride if you have to. Once you think you found the right one, add the following sections:
+2. Find out the VS, PS or VS/PS pair that only appears in the scene in which you want to apply a preset. This part might be a little tricky because sometimes you think you found a particular VS/PS pair that only appears in a scene but only later discover that it is also used somewhere else. Use frame analyse and IndexBufferFilter if you have to. Once you think you found the right one, add the following sections:
 
 <pre>
 [ShaderOverridePresetMenu1]
 Hash = psxxxx
 Partner = vsxxxx
+;IndexBufferFilter = xxxxx
 Preset = Menu
 
 [ShaderOverridePresetCutscene1]
 Hash = psxxxx
 Partner = vsxxxx
+;IndexBufferFilter = xxxxx
 Preset = Cutscene
 </pre>
 
