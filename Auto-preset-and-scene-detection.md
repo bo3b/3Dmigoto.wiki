@@ -19,14 +19,14 @@ convergence = 0.3
 <pre>
 [ShaderOverridePresetMenu1]
 Hash = psxxxx
-Partner = vsxxxx
-;IndexBufferFilter = xxxxx
+Partner = vsxxxx ;optional
+;IndexBufferFilter = xxxxx ;optional
 Preset = Menu
 
 [ShaderOverridePresetCutscene1]
 Hash = psxxxx
-Partner = vsxxxx
-;IndexBufferFilter = xxxxx
+Partner = vsxxxx ;optional
+;IndexBufferFilter = xxxxx ;optional
 Preset = Cutscene
 </pre>
 
