@@ -1,32 +1,41 @@
 Welcome to the 3Dmigoto wiki!  (fairly out of date)
 
-***
-[Replacing textures in v1.2.11](https://github.com/bo3b/3Dmigoto/wiki/Replacing-textures)
+## Getting Started
 
-[Injecting custom shaders in v1.2.22](https://github.com/bo3b/3Dmigoto/wiki/Injecting-custom-shaders)
+[Getting started finding and fixing shaders](https://github.com/bo3b/3Dmigoto/wiki/Using-3Dmigoto-to-find-and-fix-shaders)
 
-[Output Merger blend state override in v1.2.30](https://github.com/bo3b/3Dmigoto/wiki/Output-Merger-blend-state-override)
+## Features
 
-[7-20-15: Using the texture filtering in v1.1.34](https://github.com/bo3b/3Dmigoto/wiki/Texture-Filtering)
+[Replacing textures (v1.2.11)](https://github.com/bo3b/3Dmigoto/wiki/Replacing-textures)
 
-[Using the arbitrary resource copying in v1.2.4](https://github.com/bo3b/3Dmigoto/wiki/Resource-Copying)
+[Injecting custom shaders (v1.2.22)](https://github.com/bo3b/3Dmigoto/wiki/Injecting-custom-shaders)
 
-[Tutorial for adding an automatic crosshair depth adjustment (Advanced!)](https://github.com/bo3b/3Dmigoto/wiki/Auto-Crosshair)
-***
+[Output Merger blend state override (v1.2.30)](https://github.com/bo3b/3Dmigoto/wiki/Output-Merger-blend-state-override)
 
-[Getting started finding and fixing shaders ](https://github.com/bo3b/3Dmigoto/wiki/Using-3Dmigoto-to-find-and-fix-shaders)
+[Using the texture filtering (v1.1.34)](https://github.com/bo3b/3Dmigoto/wiki/Texture-Filtering)
 
-[Notes specific to each game](https://github.com/bo3b/3Dmigoto/wiki/Game-notes)
+[Using the arbitrary resource copying (v1.2.4)](https://github.com/bo3b/3Dmigoto/wiki/Resource-Copying)
 
-***
+[Auto preset and scene detection (v1.2.62)](https://github.com/bo3b/3Dmigoto/wiki/Auto-preset-and-scene-detection)
+
+[Scissor clipping (v1.2.63)](https://github.com/bo3b/3Dmigoto/wiki/Scissor-clipping)
+
+[Upscale resolution (v1.2.63)](https://github.com/bo3b/3Dmigoto/wiki/Upscale-resolution)
 
 [Switch to keyboard for shader hunting](https://github.com/bo3b/3Dmigoto/wiki/Switching-to-keyboard-for-shader-hunting)
 
-[Source-level debugging of 3Dmigoto](https://github.com/bo3b/3Dmigoto/wiki/Source-level-debugging-using-VS2013-Express)
+## Advanced Techniques
+
+[Tutorial for adding an automatic crosshair depth adjustment (Advanced!)](https://github.com/bo3b/3Dmigoto/wiki/Auto-Crosshair)
+
+## Games
+
+[Notes specific to each game](https://github.com/bo3b/3Dmigoto/wiki/Game-notes)
 
 [Misc Notes](https://github.com/bo3b/3Dmigoto/wiki/Notes)
 
+## Development
+
+[Source-level debugging of 3Dmigoto](https://github.com/bo3b/3Dmigoto/wiki/Source-level-debugging-using-VS2013-Express)
+
 [Todo list](https://github.com/bo3b/3Dmigoto/wiki/Todo)
-<br>
-<br>
-<br>
