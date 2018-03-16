@@ -19,14 +19,19 @@ section to actually draw the shader (in fact these can be called from
 any command list if one was so inclined). All draw calls except indirect
 are supported.
 
-The biggest missing feature is the ability to create custom resources
-(e.g. vertex buffers, render targets or UAVs to pass between shaders),
-but this still has some use even without this support. Vertex shaders
-can manufacture their own coordinates from the SV_VertexID, and we can
-render to existing render targets, or copies of existing render targets.
+Resources (e.g. render targets or UAVs to pass between shaders) can be assigned
+via the [arbitrary resource
+copying](https://github.com/bo3b/3Dmigoto/wiki/Resource-Copying) support, and
+custom resources can be created if enough detail is specified in their
+[Resource] section, or loaded from a file on disk. The biggest missing piece is
+the ability to set the vertex buffer layout - creating custom vertex buffers is
+possible, but of limited use without this, however Vertex shaders can
+manufacture their own coordinates from the SV_VertexID to make up for this.
 
 We also will want to be able to control the output merger state for this
-to be most useful.
+to be most useful, which is covered
+[here](https://github.com/bo3b/3Dmigoto/wiki/Output-Merger-blend-state-override).
+3DMigoto also supports depth/stencil, rasterizer and input topology overrides.
 
 e.g.
 
