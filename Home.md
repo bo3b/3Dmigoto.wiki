@@ -4,6 +4,8 @@ Welcome to the 3Dmigoto wiki!  (fairly out of date)
 
 [Getting started finding and fixing shaders](https://github.com/bo3b/3Dmigoto/wiki/Using-3Dmigoto-to-find-and-fix-shaders)
 
+[Schwing getting started guide](https://github.com/bo3b/3Dmigoto/wiki/Schwing-getting-started-guide)
+
 ## Features
 
 [Replacing textures (v1.2.11)](https://github.com/bo3b/3Dmigoto/wiki/Replacing-textures)
