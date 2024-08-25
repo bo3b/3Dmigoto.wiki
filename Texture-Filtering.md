@@ -38,7 +38,7 @@ At the moment there are two ways to find the texture hashes:
 <br> The other ids there correspond to other texture slot numbers, so if you needed to filter based on the texture in slot 1 you would use x2=ps-t1 <br>
 
 2) Using frame analysis:
-```
+```ini
 [Hunting]
 analyse_frame = VK_F8
 analyse_options = filename_reg
@@ -58,9 +58,9 @@ If you have any tools that can work with whatever format dds files they are in y
 
 DHR found that at present:
 > Also is important to mention that with 3Dmigoto is necessary to use the PS in the hash part, for the example:
->```
+>```ini
 >[ShaderOverrideHUD1]
->Hash=7ff9e9526ba34616  <---- Use the PS, not VS
+>Hash=7ff9e9526ba34616  ;<---- Use the PS, not VS
 >x2=ps-t0
 >```
 > I just use this to push only the Crosshair and Target icon in Crysis 3, the rest of the HUD is untouch.
